@@ -8,7 +8,7 @@ The project focused on designing and developing a custom game controller using A
 
 ## Project Photo
 
-![Arduino-Based Game Controller](project-photo.jpg)
+![Arduino-Based Game Controller](project-photo.jpeg)
 
 ## Technologies Used
 - Arduino Uno
